@@ -19,10 +19,11 @@ from ultralytics import YOLO
 # Configuration & Constants
 # -----------------------------------------------------------------------------
 APP_DIR = Path(__file__).resolve().parent
-MODEL_PATH = APP_DIR / "models" / "best.pt"
-OVERALL_CSV = APP_DIR / "model_comparison_overall.csv"
-PER_CLASS_CSV = APP_DIR / "model_comparison_per_class.csv"
-COMPARISON_IMG = APP_DIR / "model_comparison_summary.png"
+ASSETS_DIR = APP_DIR / "vehicle-dashboard" / "models"
+MODEL_PATH = ASSETS_DIR / "best.pt"
+OVERALL_CSV = ASSETS_DIR / "model_comparison_overall.csv"
+PER_CLASS_CSV = ASSETS_DIR / "model_comparison_per_class.csv"
+COMPARISON_IMG = ASSETS_DIR / "model_comparison_summary.png"
 
 SUPPORTED_CLASSES = ["Ambulance", "Bus", "Car", "Truck"]
 

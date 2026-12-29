@@ -1,0 +1,4 @@
+Model,Ambulance,Bus,Car,Truck
+YOLO26n,1.0,0.9969,0.9505,0.9773
+YOLO26m,1.0,1.0,0.9136,1.0
+RT-DETR-L,1.0,0.9937,0.8742,1.0
